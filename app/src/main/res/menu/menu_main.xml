@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_search"
+        android:icon="@drawable/ic_search"
+        android:title="Search"
+        app:showAsAction="ifRoom|collapseActionView"
+        app:actionViewClass="androidx.appcompat.widget.SearchView" />
+
+    <item
+        android:id="@+id/action_import_files"
+        android:icon="@drawable/ic_add"
+        android:title="Import Files"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_import_folder"
+        android:title="Import Folder"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_view_albums"
+        android:title="Albums"
+        app:showAsAction="ifRoom"
+        android:visible="false" />
+
+    <item
+        android:id="@+id/action_view_folders"
+        android:title="Folders"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_sort"
+        android:icon="@drawable/ic_sort"
+        android:title="Sort"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_change_pin"
+        android:icon="@drawable/ic_lock"
+        android:title="Change PIN"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_settings"
+        android:icon="@drawable/ic_settings"
+        android:title="Settings"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_lock"
+        android:icon="@drawable/ic_lock_outline"
+        android:title="Lock Vault"
+        app:showAsAction="never" />
+
+</menu>

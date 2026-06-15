@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="spacing_xxs">2dp</dimen>
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_s">8dp</dimen>
+    <dimen name="spacing_m">12dp</dimen>
+    <dimen name="spacing_l">16dp</dimen>
+    <dimen name="spacing_xl">24dp</dimen>
+    <dimen name="spacing_xxl">32dp</dimen>
+    <dimen name="spacing_xxxl">48dp</dimen>
+
+    <dimen name="corner_radius_s">8dp</dimen>
+    <dimen name="corner_radius_m">12dp</dimen>
+    <dimen name="corner_radius_l">16dp</dimen>
+    <dimen name="corner_radius_xl">20dp</dimen>
+    <dimen name="corner_radius_pill">999dp</dimen>
+
+    <dimen name="icon_size_xs">16dp</dimen>
+    <dimen name="icon_size_s">20dp</dimen>
+    <dimen name="icon_size_m">24dp</dimen>
+    <dimen name="icon_size_l">28dp</dimen>
+    <dimen name="icon_size_xl">32dp</dimen>
+
+    <dimen name="button_height_s">36dp</dimen>
+    <dimen name="button_height_m">44dp</dimen>
+    <dimen name="button_height_l">56dp</dimen>
+
+    <dimen name="toolbar_height">56dp</dimen>
+    <dimen name="bottom_bar_height">56dp</dimen>
+
+    <dimen name="media_grid_spacing">4dp</dimen>
+    <dimen name="media_item_height">140dp</dimen>
+    <dimen name="folder_item_height">80dp</dimen>
+
+    <dimen name="pin_dot_size">18dp</dimen>
+    <dimen name="pin_button_size">80dp</dimen>
+
+    <dimen name="fab_size">56dp</dimen>
+    <dimen name="fab_margin">16dp</dimen>
+
+    <dimen name="elevation_low">2dp</dimen>
+    <dimen name="elevation_medium">4dp</dimen>
+    <dimen name="elevation_high">8dp</dimen>
+</resources>
